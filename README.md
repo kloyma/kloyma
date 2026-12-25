@@ -22,7 +22,7 @@
   <a href="https://discordapp.com/users/kloyma" target="_blank">
     <img src="https://img.shields.io/badge/-331717?style=style=for-the-badge&logo=discord&logoColor=white" width=60 >
     </a>
-  <a href="https://t.me/kloyma_info" target="_blank">
+  <a href="https://t.me/venscol_info" target="_blank">
     <img src="https://img.shields.io/badge/-241517?style=style=for-the-badge&logo=telegram&logoColor=white" width=75 >
     </a>
   <a href="https://vk.com/kloymas" target="_blank">
